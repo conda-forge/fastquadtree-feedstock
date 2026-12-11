@@ -12,7 +12,7 @@ source:
   sha256: d8eff682571e54179ed2b389bfed58e529611bf914945f7fe798e66edeee318e
 
 build:
-  number: 0
+  number: 1
   script:
     - if: osx
       then: export RUSTFLAGS="-C link-arg=-Wl,-headerpad_max_install_names"
